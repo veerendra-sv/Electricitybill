@@ -1,0 +1,81 @@
+
+
+
+html, body{
+    margin: 0;
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 10pt;
+    background: #f2f4f6;
+}
+:focus{
+    outline: none;
+}
+section{
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+section .panel{
+    width: 400px;
+    height: 450px;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 10px 20px #ccc;
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+}
+section .panel h2{
+    text-align: center;
+}
+section .panel h3{
+    border-bottom: 1px solid #ccc;
+}
+section .panel table{
+    border-collapse: collapse;
+}
+section .panel table thead{
+    background: dodgerblue;
+    color: white;
+}
+section .panel table thead tr,
+section .panel table tr{
+    height: 30px;
+}
+section .panel table thead tr th,
+section .panel table tr td{
+    text-align: center;
+    border: 1px solid #ccc;
+}
+section .panel legend{
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+section .panel input{
+    height: 30px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+section .panel button{
+    height: 30px;
+    margin-top: 20px;
+    border: none;
+    background: dodgerblue;
+    color: white;
+    border-radius: 4px;
+}
+section .panel button:hover{
+    cursor: pointer;
+    background: rgb(14, 134, 255);
+}
+section .panel label{
+    margin-top: 30px;
+    font-size: 12pt;
+    font-weight: bold;
+    color: green;
+    text-align: center;
+}
